@@ -1,0 +1,361 @@
+test,valeur,protocole,essai,resultat
+methode,Random Forest seul,partages,0,0.93
+methode,Random Forest avec SMOTE,partages,0,0.92
+methode,Empilement des 4 modèles,partages,0,0.94
+agtron,erreur moyenne,partages,0,2.5750750000000027
+agtron,R2,partages,0,0.990737796812906
+intensite,2,partages,0,0.908
+intensite,5,partages,0,0.8560000000000001
+intensite,10,partages,0,0.7300000000000001
+methode,Random Forest seul,partages,1,0.97
+methode,Random Forest avec SMOTE,partages,1,0.96
+methode,Empilement des 4 modèles,partages,1,0.95
+agtron,erreur moyenne,partages,1,2.503370000000004
+agtron,R2,partages,1,0.992411549446061
+intensite,2,partages,1,0.945
+intensite,5,partages,1,0.8700000000000001
+intensite,10,partages,1,0.7310000000000001
+methode,Random Forest seul,partages,2,0.96
+methode,Random Forest avec SMOTE,partages,2,0.95
+methode,Empilement des 4 modèles,partages,2,0.96
+agtron,erreur moyenne,partages,2,2.543970000000002
+agtron,R2,partages,2,0.9905755703791895
+intensite,2,partages,2,0.9469999999999998
+intensite,5,partages,2,0.857
+intensite,10,partages,2,0.727
+methode,Random Forest seul,partages,3,0.94
+methode,Random Forest avec SMOTE,partages,3,0.94
+methode,Empilement des 4 modèles,partages,3,0.93
+agtron,erreur moyenne,partages,3,2.587569999999999
+agtron,R2,partages,3,0.9888239974385095
+intensite,2,partages,3,0.916
+intensite,5,partages,3,0.8219999999999998
+intensite,10,partages,3,0.702
+methode,Random Forest seul,partages,4,0.97
+methode,Random Forest avec SMOTE,partages,4,0.95
+methode,Empilement des 4 modèles,partages,4,0.94
+agtron,erreur moyenne,partages,4,2.3104949999999977
+agtron,R2,partages,4,0.9912232228288607
+intensite,2,partages,4,0.9369999999999999
+intensite,5,partages,4,0.857
+intensite,10,partages,4,0.716
+methode,Random Forest seul,partages,5,0.95
+methode,Random Forest avec SMOTE,partages,5,0.95
+methode,Empilement des 4 modèles,partages,5,0.95
+agtron,erreur moyenne,partages,5,2.4884750000000087
+agtron,R2,partages,5,0.9910693641471457
+intensite,2,partages,5,0.9269999999999999
+intensite,5,partages,5,0.8620000000000001
+intensite,10,partages,5,0.747
+methode,Random Forest seul,partages,6,0.97
+methode,Random Forest avec SMOTE,partages,6,0.95
+methode,Empilement des 4 modèles,partages,6,0.93
+agtron,erreur moyenne,partages,6,2.475700000000004
+agtron,R2,partages,6,0.9918048650384272
+intensite,2,partages,6,0.932
+intensite,5,partages,6,0.836
+intensite,10,partages,6,0.7020000000000001
+methode,Random Forest seul,partages,7,0.94
+methode,Random Forest avec SMOTE,partages,7,0.94
+methode,Empilement des 4 modèles,partages,7,0.92
+agtron,erreur moyenne,partages,7,2.200519999999992
+agtron,R2,partages,7,0.9934098898441518
+intensite,2,partages,7,0.9259999999999999
+intensite,5,partages,7,0.8510000000000002
+intensite,10,partages,7,0.7070000000000001
+methode,Random Forest seul,partages,8,0.95
+methode,Random Forest avec SMOTE,partages,8,0.94
+methode,Empilement des 4 modèles,partages,8,0.94
+agtron,erreur moyenne,partages,8,2.541725000000008
+agtron,R2,partages,8,0.9893354266309654
+intensite,2,partages,8,0.9189999999999999
+intensite,5,partages,8,0.833
+intensite,10,partages,8,0.705
+methode,Random Forest seul,partages,9,0.97
+methode,Random Forest avec SMOTE,partages,9,0.98
+methode,Empilement des 4 modèles,partages,9,0.97
+agtron,erreur moyenne,partages,9,2.665370000000004
+agtron,R2,partages,9,0.9912394628330338
+intensite,2,partages,9,0.9359999999999999
+intensite,5,partages,9,0.859
+intensite,10,partages,9,0.7140000000000001
+methode,Random Forest seul,partages,10,0.98
+methode,Random Forest avec SMOTE,partages,10,0.97
+methode,Empilement des 4 modèles,partages,10,0.98
+agtron,erreur moyenne,partages,10,2.250385000000002
+agtron,R2,partages,10,0.9933596157998245
+intensite,2,partages,10,0.9560000000000001
+intensite,5,partages,10,0.8859999999999999
+intensite,10,partages,10,0.732
+methode,Random Forest seul,partages,11,0.94
+methode,Random Forest avec SMOTE,partages,11,0.94
+methode,Empilement des 4 modèles,partages,11,0.92
+agtron,erreur moyenne,partages,11,2.3675299999999893
+agtron,R2,partages,11,0.9905993940382614
+intensite,2,partages,11,0.9099999999999999
+intensite,5,partages,11,0.8149999999999998
+intensite,10,partages,11,0.712
+methode,Random Forest seul,partages,12,0.94
+methode,Random Forest avec SMOTE,partages,12,0.94
+methode,Empilement des 4 modèles,partages,12,0.93
+agtron,erreur moyenne,partages,12,2.405369999999992
+agtron,R2,partages,12,0.9926641104514525
+intensite,2,partages,12,0.923
+intensite,5,partages,12,0.833
+intensite,10,partages,12,0.739
+methode,Random Forest seul,partages,13,0.95
+methode,Random Forest avec SMOTE,partages,13,0.96
+methode,Empilement des 4 modèles,partages,13,0.96
+agtron,erreur moyenne,partages,13,2.326479999999996
+agtron,R2,partages,13,0.9922066323772218
+intensite,2,partages,13,0.945
+intensite,5,partages,13,0.8540000000000001
+intensite,10,partages,13,0.731
+methode,Random Forest seul,partages,14,0.96
+methode,Random Forest avec SMOTE,partages,14,0.96
+methode,Empilement des 4 modèles,partages,14,0.94
+agtron,erreur moyenne,partages,14,2.1679549999999974
+agtron,R2,partages,14,0.9936562257047628
+intensite,2,partages,14,0.9279999999999999
+intensite,5,partages,14,0.8299999999999998
+intensite,10,partages,14,0.7230000000000001
+methode,Random Forest seul,partages,15,0.93
+methode,Random Forest avec SMOTE,partages,15,0.93
+methode,Empilement des 4 modèles,partages,15,0.94
+agtron,erreur moyenne,partages,15,2.4294950000000135
+agtron,R2,partages,15,0.9924069815499681
+intensite,2,partages,15,0.905
+intensite,5,partages,15,0.841
+intensite,10,partages,15,0.709
+methode,Random Forest seul,partages,16,0.97
+methode,Random Forest avec SMOTE,partages,16,0.96
+methode,Empilement des 4 modèles,partages,16,0.97
+agtron,erreur moyenne,partages,16,2.6498749999999927
+agtron,R2,partages,16,0.9896145371037495
+intensite,2,partages,16,0.9479999999999998
+intensite,5,partages,16,0.8709999999999999
+intensite,10,partages,16,0.7350000000000001
+methode,Random Forest seul,partages,17,0.95
+methode,Random Forest avec SMOTE,partages,17,0.96
+methode,Empilement des 4 modèles,partages,17,0.95
+agtron,erreur moyenne,partages,17,2.7002799999999887
+agtron,R2,partages,17,0.990461624738021
+intensite,2,partages,17,0.9309999999999998
+intensite,5,partages,17,0.8720000000000001
+intensite,10,partages,17,0.745
+methode,Random Forest seul,partages,18,0.98
+methode,Random Forest avec SMOTE,partages,18,0.98
+methode,Empilement des 4 modèles,partages,18,0.97
+agtron,erreur moyenne,partages,18,2.483214999999996
+agtron,R2,partages,18,0.9905156248402082
+intensite,2,partages,18,0.962
+intensite,5,partages,18,0.884
+intensite,10,partages,18,0.734
+methode,Random Forest seul,partages,19,0.91
+methode,Random Forest avec SMOTE,partages,19,0.91
+methode,Empilement des 4 modèles,partages,19,0.95
+agtron,erreur moyenne,partages,19,2.5565250000000015
+agtron,R2,partages,19,0.989151467613757
+intensite,2,partages,19,0.914
+intensite,5,partages,19,0.8620000000000001
+intensite,10,partages,19,0.724
+methode,Random Forest seul,lots,0,0.9895833333333334
+methode,Random Forest avec SMOTE,lots,0,1.0
+methode,Empilement des 4 modèles,lots,0,0.9895833333333334
+agtron,erreur moyenne,lots,0,2.775364583333326
+agtron,R2,lots,0,0.9933201250459777
+methode,Random Forest seul,lots,1,0.9072164948453608
+methode,Random Forest avec SMOTE,lots,1,0.8969072164948454
+methode,Empilement des 4 modèles,lots,1,0.8865979381443299
+agtron,erreur moyenne,lots,1,4.139139175257721
+agtron,R2,lots,1,0.9824886424585544
+methode,Random Forest seul,lots,2,0.9528301886792453
+methode,Random Forest avec SMOTE,lots,2,0.9528301886792453
+methode,Empilement des 4 modèles,lots,2,0.9339622641509434
+agtron,erreur moyenne,lots,2,3.4493537735849107
+agtron,R2,lots,2,0.981805221166727
+methode,Random Forest seul,lots,3,0.8585858585858586
+methode,Random Forest avec SMOTE,lots,3,0.8181818181818182
+methode,Empilement des 4 modèles,lots,3,0.7878787878787878
+agtron,erreur moyenne,lots,3,3.9136464646464595
+agtron,R2,lots,3,0.9707138244496712
+methode,Random Forest seul,origine,AF,0.8431372549019608
+methode,Random Forest avec SMOTE,origine,AF,0.8725490196078431
+methode,Empilement des 4 modèles,origine,AF,0.9019607843137255
+agtron,erreur moyenne,origine,AF,4.205990196078442
+agtron,R2,origine,AF,0.979565297957076
+methode,Random Forest seul,origine,AG,0.9278350515463918
+methode,Random Forest avec SMOTE,origine,AG,0.9175257731958762
+methode,Empilement des 4 modèles,origine,AG,0.8865979381443299
+agtron,erreur moyenne,origine,AG,3.1858711340206236
+agtron,R2,origine,AG,0.9759909264109894
+methode,Random Forest seul,origine,RD,0.8653846153846154
+methode,Random Forest avec SMOTE,origine,RD,0.8461538461538461
+methode,Empilement des 4 modèles,origine,RD,0.8365384615384616
+agtron,erreur moyenne,origine,RD,3.356086538461535
+agtron,R2,origine,RD,0.9873781627816274
+methode,Random Forest seul,origine,RT,0.968421052631579
+methode,Random Forest avec SMOTE,origine,RT,0.9789473684210527
+methode,Empilement des 4 modèles,origine,RT,0.9578947368421052
+agtron,erreur moyenne,origine,RT,3.613515789473678
+agtron,R2,origine,RT,0.98728881645085
+regle des lots,2,109,0,0.9334858229137293
+regle des lots,2,109,1,0.9342365815528921
+regle des lots,2,109,2,0.9052401046848657
+regle des lots,2,109,3,0.927086564693621
+regle des lots,2,109,4,0.913469735720375
+regle des lots,4,53,0,0.9117535591029926
+regle des lots,4,53,1,0.9142934247896196
+regle des lots,4,53,2,0.9145822342762383
+regle des lots,4,53,3,0.924575057863207
+regle des lots,4,53,4,0.9248181168001453
+regle des lots,6,38,0,0.9097450736320105
+regle des lots,6,38,1,0.9143077988696708
+regle des lots,6,38,2,0.8994604334601524
+regle des lots,6,38,3,0.8860074083740727
+regle des lots,6,38,4,0.8958874991216359
+regle des lots,8,26,0,0.9120370370370371
+regle des lots,8,26,1,0.9174074074074074
+regle des lots,8,26,2,0.8949074074074075
+regle des lots,8,26,3,0.9149074074074074
+regle des lots,8,26,4,0.8943518518518518
+taille,50,partages,0,0.93
+taille,50,partages,1,0.98
+taille,50,partages,2,0.96
+taille,50,partages,3,0.96
+taille,50,partages,4,0.95
+taille,50,partages,5,0.93
+taille,50,partages,6,0.93
+taille,50,partages,7,0.94
+taille,50,partages,8,0.91
+taille,50,partages,9,0.85
+taille,50,partages,10,0.96
+taille,50,partages,11,0.92
+taille,50,partages,12,0.96
+taille,50,partages,13,0.93
+taille,50,partages,14,0.95
+taille,50,partages,15,0.96
+taille,50,partages,16,0.97
+taille,50,partages,17,0.94
+taille,50,partages,18,0.98
+taille,50,partages,19,0.93
+taille,100,partages,0,0.93
+taille,100,partages,1,0.98
+taille,100,partages,2,0.94
+taille,100,partages,3,0.94
+taille,100,partages,4,0.94
+taille,100,partages,5,0.95
+taille,100,partages,6,0.94
+taille,100,partages,7,0.95
+taille,100,partages,8,0.94
+taille,100,partages,9,0.95
+taille,100,partages,10,0.97
+taille,100,partages,11,0.93
+taille,100,partages,12,0.95
+taille,100,partages,13,0.92
+taille,100,partages,14,0.95
+taille,100,partages,15,0.95
+taille,100,partages,16,0.96
+taille,100,partages,17,0.95
+taille,100,partages,18,0.98
+taille,100,partages,19,0.94
+taille,200,partages,0,0.93
+taille,200,partages,1,0.95
+taille,200,partages,2,0.94
+taille,200,partages,3,0.94
+taille,200,partages,4,0.95
+taille,200,partages,5,0.94
+taille,200,partages,6,0.95
+taille,200,partages,7,0.95
+taille,200,partages,8,0.95
+taille,200,partages,9,0.98
+taille,200,partages,10,0.98
+taille,200,partages,11,0.91
+taille,200,partages,12,0.93
+taille,200,partages,13,0.96
+taille,200,partages,14,0.94
+taille,200,partages,15,0.92
+taille,200,partages,16,0.97
+taille,200,partages,17,0.98
+taille,200,partages,18,0.98
+taille,200,partages,19,0.93
+limites des classes,-5,partages,0,0.94
+limites des classes,-5,partages,1,0.9
+limites des classes,-5,partages,2,0.92
+limites des classes,-5,partages,3,0.93
+limites des classes,-5,partages,4,0.91
+limites des classes,-5,partages,5,0.96
+limites des classes,-5,partages,6,0.95
+limites des classes,-5,partages,7,0.91
+limites des classes,-5,partages,8,0.91
+limites des classes,-5,partages,9,0.91
+limites des classes,-5,partages,10,0.96
+limites des classes,-5,partages,11,0.95
+limites des classes,-5,partages,12,0.93
+limites des classes,-5,partages,13,0.92
+limites des classes,-5,partages,14,0.96
+limites des classes,-5,partages,15,0.96
+limites des classes,-5,partages,16,0.95
+limites des classes,-5,partages,17,0.93
+limites des classes,-5,partages,18,0.94
+limites des classes,-5,partages,19,0.94
+limites des classes,-2,partages,0,0.89
+limites des classes,-2,partages,1,0.88
+limites des classes,-2,partages,2,0.98
+limites des classes,-2,partages,3,0.97
+limites des classes,-2,partages,4,0.93
+limites des classes,-2,partages,5,0.94
+limites des classes,-2,partages,6,0.94
+limites des classes,-2,partages,7,0.96
+limites des classes,-2,partages,8,0.94
+limites des classes,-2,partages,9,0.93
+limites des classes,-2,partages,10,0.96
+limites des classes,-2,partages,11,0.94
+limites des classes,-2,partages,12,0.95
+limites des classes,-2,partages,13,0.95
+limites des classes,-2,partages,14,0.95
+limites des classes,-2,partages,15,0.98
+limites des classes,-2,partages,16,0.96
+limites des classes,-2,partages,17,0.9
+limites des classes,-2,partages,18,0.96
+limites des classes,-2,partages,19,0.93
+limites des classes,2,partages,0,0.93
+limites des classes,2,partages,1,0.91
+limites des classes,2,partages,2,0.96
+limites des classes,2,partages,3,0.91
+limites des classes,2,partages,4,0.93
+limites des classes,2,partages,5,0.9
+limites des classes,2,partages,6,0.89
+limites des classes,2,partages,7,0.94
+limites des classes,2,partages,8,0.91
+limites des classes,2,partages,9,0.93
+limites des classes,2,partages,10,0.88
+limites des classes,2,partages,11,0.92
+limites des classes,2,partages,12,0.97
+limites des classes,2,partages,13,0.96
+limites des classes,2,partages,14,0.91
+limites des classes,2,partages,15,0.9
+limites des classes,2,partages,16,0.92
+limites des classes,2,partages,17,0.93
+limites des classes,2,partages,18,0.91
+limites des classes,2,partages,19,0.92
+limites des classes,5,partages,0,0.94
+limites des classes,5,partages,1,0.92
+limites des classes,5,partages,2,0.96
+limites des classes,5,partages,3,0.95
+limites des classes,5,partages,4,0.92
+limites des classes,5,partages,5,0.9
+limites des classes,5,partages,6,0.96
+limites des classes,5,partages,7,0.94
+limites des classes,5,partages,8,0.9
+limites des classes,5,partages,9,0.93
+limites des classes,5,partages,10,0.93
+limites des classes,5,partages,11,0.9
+limites des classes,5,partages,12,0.95
+limites des classes,5,partages,13,0.91
+limites des classes,5,partages,14,0.92
+limites des classes,5,partages,15,0.95
+limites des classes,5,partages,16,0.94
+limites des classes,5,partages,17,0.95
+limites des classes,5,partages,18,0.95
+limites des classes,5,partages,19,0.93

@@ -1,0 +1,399 @@
+No,origine,agtron,classe,partage
+1,AF,121.2,Clair,entrainement
+2,AF,122.6,Clair,test
+3,AF,122.4,Clair,test
+4,AF,121.0,Clair,entrainement
+5,AF,113.4,Clair,entrainement
+6,AF,119.1,Clair,entrainement
+7,AF,124.6,Clair,entrainement
+8,AF,124.3,Clair,entrainement
+9,AF,124.5,Clair,entrainement
+10,AF,99.3,Clair,entrainement
+11,AF,98.9,Clair,entrainement
+12,AF,98.8,Clair,entrainement
+13,AF,99.9,Clair,entrainement
+14,AF,98.1,Clair,entrainement
+15,AF,100.0,Clair,test
+16,AF,98.1,Clair,entrainement
+17,AF,98.1,Clair,entrainement
+18,AF,97.3,Clair,entrainement
+19,AF,63.4,Moyen,test
+20,AF,65.7,Moyen,entrainement
+21,AF,64.0,Moyen,test
+22,AF,62.1,Moyen,entrainement
+23,AF,62.6,Moyen,test
+24,AF,62.4,Moyen,entrainement
+25,AF,64.4,Moyen,test
+26,AF,67.2,Moyen,entrainement
+27,AF,64.0,Moyen,entrainement
+28,AF,63.9,Moyen,entrainement
+29,AF,64.6,Moyen,entrainement
+30,AF,65.1,Moyen,test
+31,AF,51.6,Moyen,entrainement
+32,AF,53.3,Moyen,test
+33,AF,52.1,Moyen,entrainement
+34,AF,53.6,Moyen,entrainement
+35,AF,53.0,Moyen,entrainement
+36,AF,53.4,Moyen,entrainement
+37,AF,51.7,Moyen,entrainement
+38,AF,51.3,Moyen,entrainement
+39,AF,50.8,Moyen,entrainement
+40,AF,52.8,Moyen,entrainement
+41,AF,52.9,Moyen,test
+42,AF,51.0,Moyen,entrainement
+43,AF,44.2,Foncé,entrainement
+44,AF,44.5,Foncé,test
+45,AF,45.7,Foncé,test
+46,AF,44.5,Foncé,entrainement
+47,AF,45.0,Foncé,entrainement
+48,AF,46.4,Foncé,entrainement
+49,AF,45.3,Foncé,entrainement
+50,AF,44.6,Foncé,entrainement
+51,AF,44.1,Foncé,entrainement
+52,AF,46.1,Foncé,entrainement
+53,AF,44.4,Foncé,entrainement
+54,AF,44.3,Foncé,test
+55,AF,24.8,Très foncé,entrainement
+56,AF,24.8,Très foncé,test
+57,AF,25.4,Très foncé,test
+58,AF,24.5,Très foncé,entrainement
+59,AF,24.9,Très foncé,entrainement
+60,AF,24.9,Très foncé,entrainement
+61,AF,25.8,Très foncé,entrainement
+62,AF,23.8,Très foncé,entrainement
+63,AF,24.5,Très foncé,test
+64,AF,24.5,Très foncé,entrainement
+65,AF,25.4,Très foncé,entrainement
+66,AF,24.7,Très foncé,entrainement
+67,AF,19.4,Très foncé,entrainement
+68,AF,19.6,Très foncé,entrainement
+69,AF,19.1,Très foncé,entrainement
+70,AF,19.3,Très foncé,entrainement
+71,AF,19.6,Très foncé,entrainement
+72,AF,19.4,Très foncé,test
+73,AF,19.4,Très foncé,test
+74,AF,18.9,Très foncé,test
+75,AF,19.9,Très foncé,entrainement
+76,AF,19.5,Très foncé,entrainement
+77,AF,19.7,Très foncé,entrainement
+78,AF,18.4,Très foncé,test
+79,AF,10.4,Très foncé,test
+80,AF,10.5,Très foncé,entrainement
+81,AF,10.4,Très foncé,entrainement
+82,AF,9.6,Très foncé,entrainement
+83,AF,10.3,Très foncé,entrainement
+84,AF,10.2,Très foncé,entrainement
+85,AF,10.4,Très foncé,entrainement
+86,AF,10.2,Très foncé,entrainement
+87,AF,9.7,Très foncé,test
+88,AF,10.3,Très foncé,entrainement
+89,AF,10.0,Très foncé,entrainement
+90,AF,10.0,Très foncé,test
+91,AF,6.3,Très foncé,test
+92,AF,6.0,Très foncé,test
+93,AF,6.4,Très foncé,entrainement
+94,AF,7.2,Très foncé,entrainement
+95,AF,6.3,Très foncé,entrainement
+96,AF,6.7,Très foncé,entrainement
+97,AF,6.3,Très foncé,entrainement
+98,AF,6.4,Très foncé,entrainement
+99,AF,6.8,Très foncé,entrainement
+100,AF,6.0,Très foncé,entrainement
+101,AF,6.0,Très foncé,entrainement
+102,AF,6.3,Très foncé,test
+103,RD,128.0,Clair,entrainement
+104,RD,122.4,Clair,entrainement
+105,RD,119.9,Clair,test
+106,RD,120.6,Clair,test
+107,RD,112.8,Clair,entrainement
+108,RD,116.0,Clair,test
+109,RD,112.4,Clair,entrainement
+110,RD,124.2,Clair,entrainement
+111,RD,123.4,Clair,entrainement
+112,RD,122.5,Clair,entrainement
+113,RD,126.7,Clair,entrainement
+114,RD,128.6,Clair,test
+115,RD,125.8,Clair,entrainement
+116,RD,128.2,Clair,entrainement
+117,RD,124.9,Clair,test
+118,RD,125.5,Clair,entrainement
+119,RD,124.3,Clair,entrainement
+120,RD,126.1,Clair,entrainement
+121,RD,124.5,Clair,entrainement
+122,RD,122.6,Clair,test
+123,RD,122.2,Clair,entrainement
+124,RD,92.4,Clair,entrainement
+125,RD,86.9,Clair,entrainement
+126,RD,88.0,Clair,entrainement
+127,RD,88.4,Clair,entrainement
+128,RD,91.8,Clair,entrainement
+129,RD,89.8,Clair,entrainement
+130,RD,91.8,Clair,entrainement
+131,RD,95.0,Clair,entrainement
+132,RD,87.4,Clair,entrainement
+133,RD,88.3,Clair,entrainement
+134,RD,92.6,Clair,entrainement
+135,RD,88.9,Clair,entrainement
+136,RD,73.7,Clair,test
+137,RD,74.2,Clair,test
+138,RD,76.1,Clair,entrainement
+139,RD,73.6,Clair,entrainement
+140,RD,72.2,Clair,entrainement
+141,RD,74.6,Clair,entrainement
+142,RD,73.0,Clair,test
+143,RD,75.5,Clair,entrainement
+144,RD,74.9,Clair,test
+145,RD,71.6,Clair,test
+146,RD,76.6,Clair,entrainement
+147,RD,50.5,Moyen,entrainement
+148,RD,51.1,Moyen,entrainement
+149,RD,51.0,Moyen,entrainement
+150,RD,50.0,Moyen,test
+151,RD,51.2,Moyen,entrainement
+152,RD,52.6,Moyen,entrainement
+153,RD,50.4,Moyen,entrainement
+154,RD,51.1,Moyen,entrainement
+155,RD,50.1,Moyen,test
+156,RD,53.0,Moyen,test
+157,RD,50.0,Moyen,test
+158,RD,51.7,Moyen,entrainement
+159,RD,39.4,Foncé,entrainement
+160,RD,41.4,Foncé,entrainement
+161,RD,39.8,Foncé,entrainement
+162,RD,37.7,Foncé,entrainement
+163,RD,40.7,Foncé,test
+164,RD,38.5,Foncé,entrainement
+165,RD,42.4,Foncé,entrainement
+166,RD,40.8,Foncé,entrainement
+167,RD,39.6,Foncé,entrainement
+168,RD,39.7,Foncé,entrainement
+169,RD,41.2,Foncé,test
+170,RD,39.0,Foncé,entrainement
+171,RD,29.1,Très foncé,entrainement
+172,RD,31.7,Foncé,entrainement
+173,RD,31.0,Foncé,entrainement
+174,RD,29.8,Très foncé,entrainement
+175,RD,31.1,Foncé,entrainement
+176,RD,30.6,Foncé,test
+177,RD,29.5,Très foncé,entrainement
+178,RD,28.9,Très foncé,entrainement
+179,RD,30.5,Foncé,entrainement
+180,RD,32.4,Foncé,entrainement
+181,RD,29.0,Très foncé,entrainement
+182,RD,30.1,Foncé,entrainement
+183,RD,15.3,Très foncé,test
+184,RD,15.5,Très foncé,entrainement
+185,RD,14.8,Très foncé,entrainement
+186,RD,15.0,Très foncé,entrainement
+187,RD,14.5,Très foncé,entrainement
+188,RD,15.0,Très foncé,entrainement
+189,RD,15.0,Très foncé,test
+190,RD,15.2,Très foncé,entrainement
+191,RD,15.7,Très foncé,entrainement
+192,RD,15.2,Très foncé,entrainement
+193,RD,15.6,Très foncé,entrainement
+194,RD,14.3,Très foncé,entrainement
+195,RD,5.2,Très foncé,entrainement
+196,RD,5.5,Très foncé,entrainement
+197,RD,5.4,Très foncé,entrainement
+198,RD,5.4,Très foncé,entrainement
+199,RD,5.6,Très foncé,entrainement
+200,RD,5.4,Très foncé,entrainement
+201,RD,5.3,Très foncé,test
+202,RD,5.8,Très foncé,entrainement
+203,RD,5.2,Très foncé,entrainement
+204,RD,5.4,Très foncé,test
+205,RD,5.3,Très foncé,entrainement
+206,RD,5.0,Très foncé,entrainement
+207,AG,97.1,Clair,entrainement
+208,AG,98.0,Clair,test
+209,AG,97.6,Clair,entrainement
+210,AG,97.8,Clair,entrainement
+211,AG,93.7,Clair,entrainement
+212,AG,95.0,Clair,entrainement
+213,AG,96.7,Clair,entrainement
+214,AG,92.3,Clair,entrainement
+215,AG,88.4,Clair,entrainement
+216,AG,89.0,Clair,test
+217,AG,86.1,Clair,entrainement
+218,AG,88.0,Clair,entrainement
+219,AG,89.1,Clair,test
+220,AG,88.4,Clair,test
+221,AG,86.5,Clair,entrainement
+222,AG,89.6,Clair,entrainement
+223,AG,72.2,Clair,entrainement
+224,AG,67.9,Moyen,test
+225,AG,70.4,Clair,entrainement
+226,AG,71.3,Clair,entrainement
+227,AG,70.8,Clair,entrainement
+228,AG,67.8,Moyen,entrainement
+229,AG,61.6,Moyen,entrainement
+230,AG,67.9,Moyen,entrainement
+231,AG,66.5,Moyen,test
+232,AG,62.9,Moyen,entrainement
+233,AG,70.6,Clair,test
+234,AG,69.3,Moyen,entrainement
+235,AG,70.6,Clair,entrainement
+236,AG,69.6,Moyen,test
+237,AG,68.2,Moyen,entrainement
+238,AG,68.4,Moyen,entrainement
+239,AG,69.3,Moyen,test
+240,AG,65.6,Moyen,test
+241,AG,65.7,Moyen,entrainement
+242,AG,66.7,Moyen,entrainement
+243,AG,65.5,Moyen,entrainement
+244,AG,53.5,Moyen,entrainement
+245,AG,56.7,Moyen,entrainement
+246,AG,53.5,Moyen,entrainement
+247,AG,52.8,Moyen,entrainement
+248,AG,56.0,Moyen,entrainement
+249,AG,55.2,Moyen,entrainement
+250,AG,53.4,Moyen,entrainement
+251,AG,53.0,Moyen,entrainement
+252,AG,54.5,Moyen,entrainement
+253,AG,53.8,Moyen,entrainement
+254,AG,55.3,Moyen,test
+255,AG,56.5,Moyen,entrainement
+256,AG,35.6,Foncé,entrainement
+257,AG,34.3,Foncé,entrainement
+258,AG,36.4,Foncé,entrainement
+259,AG,36.1,Foncé,entrainement
+260,AG,37.1,Foncé,entrainement
+261,AG,36.3,Foncé,test
+262,AG,35.3,Foncé,entrainement
+263,AG,35.5,Foncé,test
+264,AG,36.6,Foncé,entrainement
+265,AG,36.2,Foncé,entrainement
+266,AG,35.0,Foncé,entrainement
+267,AG,33.9,Foncé,entrainement
+268,AG,26.5,Très foncé,entrainement
+269,AG,29.1,Très foncé,entrainement
+270,AG,27.6,Très foncé,test
+271,AG,27.3,Très foncé,entrainement
+272,AG,27.5,Très foncé,entrainement
+273,AG,26.7,Très foncé,entrainement
+274,AG,28.1,Très foncé,test
+275,AG,26.8,Très foncé,entrainement
+276,AG,27.1,Très foncé,entrainement
+277,AG,28.3,Très foncé,entrainement
+278,AG,26.5,Très foncé,entrainement
+279,AG,27.4,Très foncé,test
+280,AG,14.0,Très foncé,test
+281,AG,13.2,Très foncé,entrainement
+282,AG,13.8,Très foncé,entrainement
+283,AG,14.3,Très foncé,test
+284,AG,13.9,Très foncé,entrainement
+285,AG,14.5,Très foncé,entrainement
+286,AG,14.4,Très foncé,entrainement
+287,AG,14.1,Très foncé,entrainement
+288,AG,14.4,Très foncé,entrainement
+289,AG,15.0,Très foncé,test
+290,AG,14.5,Très foncé,entrainement
+291,AG,14.2,Très foncé,entrainement
+292,AG,6.6,Très foncé,entrainement
+293,AG,7.0,Très foncé,entrainement
+294,AG,6.6,Très foncé,test
+295,AG,6.6,Très foncé,test
+296,AG,6.5,Très foncé,entrainement
+297,AG,6.5,Très foncé,entrainement
+298,AG,6.6,Très foncé,entrainement
+299,AG,6.6,Très foncé,test
+300,AG,6.3,Très foncé,entrainement
+301,AG,6.5,Très foncé,entrainement
+302,AG,6.3,Très foncé,test
+303,AG,6.6,Très foncé,test
+304,RT,124.1,Clair,entrainement
+305,RT,129.4,Clair,entrainement
+306,RT,128.4,Clair,test
+307,RT,130.7,Clair,test
+308,RT,127.2,Clair,entrainement
+309,RT,124.6,Clair,entrainement
+310,RT,122.8,Clair,entrainement
+311,RT,129.2,Clair,test
+312,RT,125.2,Clair,test
+313,RT,131.5,Clair,entrainement
+314,RT,129.2,Clair,entrainement
+315,RT,127.3,Clair,entrainement
+316,RT,126.0,Clair,test
+317,RT,126.3,Clair,entrainement
+318,RT,126.2,Clair,test
+319,RT,125.4,Clair,entrainement
+320,RT,127.5,Clair,entrainement
+321,RT,127.6,Clair,test
+322,RT,125.3,Clair,test
+323,RT,124.2,Clair,entrainement
+324,RT,128.5,Clair,entrainement
+325,RT,88.1,Clair,entrainement
+326,RT,87.7,Clair,entrainement
+327,RT,89.3,Clair,entrainement
+328,RT,65.5,Moyen,entrainement
+329,RT,69.3,Moyen,test
+330,RT,64.9,Moyen,entrainement
+331,RT,65.1,Moyen,entrainement
+332,RT,66.5,Moyen,entrainement
+333,RT,66.5,Moyen,entrainement
+334,RT,65.8,Moyen,entrainement
+335,RT,66.4,Moyen,entrainement
+336,RT,65.8,Moyen,test
+337,RT,64.2,Moyen,test
+338,RT,66.1,Moyen,entrainement
+339,RT,54.3,Moyen,entrainement
+340,RT,54.6,Moyen,entrainement
+341,RT,53.0,Moyen,entrainement
+342,RT,56.9,Moyen,entrainement
+343,RT,55.2,Moyen,entrainement
+344,RT,52.5,Moyen,entrainement
+345,RT,53.6,Moyen,entrainement
+346,RT,51.8,Moyen,entrainement
+347,RT,52.3,Moyen,entrainement
+348,RT,54.4,Moyen,entrainement
+349,RT,53.2,Moyen,test
+350,RT,52.5,Moyen,test
+351,RT,31.7,Foncé,entrainement
+352,RT,37.6,Foncé,entrainement
+353,RT,35.3,Foncé,entrainement
+354,RT,37.4,Foncé,entrainement
+355,RT,36.3,Foncé,entrainement
+356,RT,37.8,Foncé,test
+357,RT,35.5,Foncé,entrainement
+358,RT,36.4,Foncé,entrainement
+359,RT,37.2,Foncé,test
+360,RT,36.4,Foncé,entrainement
+361,RT,35.4,Foncé,test
+362,RT,35.6,Foncé,entrainement
+363,RT,39.4,Foncé,test
+364,RT,37.1,Foncé,entrainement
+365,RT,35.6,Foncé,test
+366,RT,36.1,Foncé,entrainement
+367,RT,34.8,Foncé,test
+368,RT,33.5,Foncé,entrainement
+369,RT,34.4,Foncé,test
+370,RT,33.8,Foncé,entrainement
+371,RT,35.6,Foncé,test
+372,RT,37.1,Foncé,entrainement
+373,RT,37.2,Foncé,entrainement
+374,RT,37.4,Foncé,test
+375,RT,15.3,Très foncé,entrainement
+376,RT,15.7,Très foncé,entrainement
+377,RT,15.8,Très foncé,test
+378,RT,14.6,Très foncé,entrainement
+379,RT,15.9,Très foncé,entrainement
+380,RT,15.8,Très foncé,entrainement
+381,RT,15.5,Très foncé,entrainement
+382,RT,15.3,Très foncé,test
+383,RT,15.0,Très foncé,entrainement
+384,RT,15.5,Très foncé,entrainement
+385,RT,15.3,Très foncé,entrainement
+386,RT,16.0,Très foncé,entrainement
+387,RT,6.2,Très foncé,entrainement
+388,RT,6.4,Très foncé,test
+389,RT,6.4,Très foncé,entrainement
+390,RT,5.9,Très foncé,test
+391,RT,6.2,Très foncé,entrainement
+392,RT,5.9,Très foncé,test
+393,RT,6.2,Très foncé,entrainement
+394,RT,5.6,Très foncé,entrainement
+395,RT,6.4,Très foncé,test
+396,RT,6.0,Très foncé,entrainement
+397,RT,5.8,Très foncé,entrainement
+398,RT,5.9,Très foncé,entrainement
